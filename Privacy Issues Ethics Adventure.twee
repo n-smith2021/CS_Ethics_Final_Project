@@ -1,0 +1,229 @@
+:: StoryTitle
+Privacy Issues Ethics Adventure
+
+
+:: StoryData
+{
+  "ifid": "13C94E32-9F82-4383-84A7-6DC7D7FC961B",
+  "format": "Harlowe",
+  "format-version": "3.3.9",
+  "start": "Start",
+  "zoom": 1
+}
+
+
+:: \ Boss {"position":"1000,175","size":"100,100"}
+As the new CEO, there are 3 ways you can fix the mess:
+
+1. Examine the database holding the sensitive data involving your customers.
+2. Update the policy on cookies.
+3. Abolish collecting sensitive data from customers from here on out.
+
+Which option do you choose?
+
+[[Examine Database -> Examine Database]]
+[[Update Policy -> Update Policy]]
+[[Why Collect Data?-> Stop Collecting Data]]
+
+''*If you have completed all three pathways, you can end the game here.*''
+[[End Game -> Finish]]
+
+
+
+
+:: \ Discard Data {"position":"1025,525","size":"100,100"}
+You advise the data engineering team to delete the old data, because we do not need it. Now the database is much smaller, and only contains data from frequent customers.
+
+You can end the game here, or explore new pathways by clicking "Next".
+
+[[Next -> Boss]]
+[[Start Over ->Start]]
+
+
+:: \ Examine Database {"position":"950,325","size":"100,100"}
+You are overlooking the data engineering team while they comb through the database. You notice that a third of the database contains data from a long time ago—5 years to be exact. The engineering team overlooks these bits of data, and does not see a problem. But you know that if another data breach were to occur, many people would be affected. 
+
+What choice would you make:
+
+[[Keep the data -> Keep Data]]
+[[Delete the Data-> Discard Data]]
+
+
+:: \ Fail {"position":"1475,900","size":"100,100"}
+Because of your lack of transparency, your customers do not trust you and take their money elsewhere. Sahara takes a big hit in sales, and the Board of Directors force you to step down as CEO.
+
+Honesty is the best policy.
+
+[[Try again? ->Start]] 
+
+
+:: \ Finish {"position":"1000,900","size":"100,100"}
+Congragulations! You fixed the mess, and Sahara is thriving. Good Job!
+
+[[Back to Start ->Start]] 
+
+
+:: \ Keep Data {"position":"850,525","size":"100,100"}
+You take a big risk and keep the old data. To compensate, you decide to increase the cybersecurity infrastrucutre, updating the network wherever you find it necessary. 
+
+The cybersecurity team reports to you that they found a vulnerability in the network, and the vulnerability is the same one that caused the data breach under the former CEO. The team will patch the vulnerability, but by law (Cyber Incident Reporting for Critical Infrastructure Act of 2022), data breaches are to be reported to CISA within 72 hours after an incident has occured. You can either take responsability and report the breach to CISA, or dodge responsability and keep moving foward.
+
+[[Report Vulnerabiity -> Report]]
+[[Dodge Responsibility ->Subpoena]]
+
+
+:: \ Keep Policy {"position":"1200,525","size":"100,100"}
+Customers begin to feel frustrated by the targeted advertisements, and are outspoken about it. An auditor finds out about how you're tracking users without their consent, and reports you. You face a multimillion dollar fine, damaging the company further. Your actions force the Board of Directors to remove you as the CEO.
+
+You should have been honest.
+
+[[Try again? ->Start]] 
+
+
+:: \ New Policy {"position":"1350,525","size":"100,100"}
+You have 4 types of categories for cookies, and each category has a unique function:
+
+''Essential:'' Essential cookies are basic site operations like logins and shopping carts; typically do not need consent to be activated.
+
+''Functional/Preferance:'' These cookies keep track of user's language, region, or display settings.
+
+''Analytics/Performance:'' These cookies track traffic within the site, and page interactions to improve the site.
+
+''Marketing/Advertising:'' These cookies track across multiple sites, building a profile of the user which can be used to send advertisements to the user.
+
+Which category do you want to implement:
+
+[[Essential -> Opt-in/Opt-out]]
+[[Functional -> Opt-in/Opt-out]]
+[[Analytics -> Opt-in/Opt-out]]
+[[Marketing -> Opt-in/Opt-out]]
+
+
+
+:: \ Opt-in/Opt-out {"position":"1350,650","size":"100,100"}
+Now that you have chosen the intended purpose of your cookies, you have to choose whether to opt-in or opt-out.
+
+''Opt-in:'' Nonessential cookies are activated ''only'' when user permitts it. 
+(Accept All Cookies)
+
+''Opt-out:'' Nonessential cookies are automatically activated, and the user has to turn it off.
+
+Which option do you choose:
+
+[[Opt-in -> Transparency]]
+[[Opt-out -> Transparency]]
+
+
+:: \ Report {"position":"750,725","size":"100,100"}
+You report the breach, even though you were not responsible for it. The cybersecurity team patches the vulnerability, and the database is more fortified than before.
+
+You can end the game here, or explore other paths by clicking "Next".
+
+[[Next -> Boss]] 
+[[Start Over ->Start]] 
+
+
+:: \ Stop Collecting Data {"position":"675,325","size":"100,100"}
+As you sit at your desk, you ask yourself: what's the point of collecting sensitive data from users? Is it really worth putting the consumer at risk to make a profit? But then you realize without the data, how would you know who your selling to? If you don't know what your target market is, how can you make adjustments to your goods and services?
+
+Collecting data is not entirely bad, but what you do with the data matters most.
+
+Do you want to continue and not collect data?
+
+[[Yes]]
+[[No]]
+
+
+:: \ Success {"position":"1350,900","size":"100,100"}
+You have updated the cookie policy for Sahara. Regardless of whether or not the customers agree with the policy, it is respected.
+
+You can choose to end the game here, or explore new pathways by clicking "Next".
+
+[[Next -> Boss]]
+[[Start Over ->Start]] 
+
+
+:: \ Transparency {"position":"1350,775","size":"100,100"}
+Do you intend to be transparent with your policy by making it plain for the user to read and understand clearly, not hiding your true intentions behind fine print?
+
+[[Yes -> Success]]
+[[No -> Fail]]
+
+
+:: \ Update Policy {"position":"1200,325","size":"100,100"}
+You take a look at the cookie policy that the former CEO put into place. As you read through the policy, you see that the website tracks the user's activity, regardless of whether or not nonessential cookies are activated. This is considered to be unlawful. Do you wish to keep the same policy, or construct a new one?
+
+[[Keep Policy -> Keep Policy]]
+[[Create New Policy -> New Policy]]
+
+
+:: Account {"position":"200,225","size":"100,100"}
+As you create your account, you fill out all the required fields in the form. You entered your first name, last name, birthdate, phone number, email address, and password. Upon completeting the sign up process, you receive the 15% discount. You are so excited, you spend hours shopping on Sahara. You find all the latest deals, and fill your cart with as much items as you possibly can.
+
+You finally reach the checkout window, and enter your credit card information, as well as your home address for billing purposes. Before you can complete the purchase, you are asked if you want your information to be saved for faster checkouts in the future.
+
+[[Save Credit Card Info->Breach]]
+[[Don't Save Credit Card Info->Breach]]
+
+
+:: Breach {"position":"200,350","size":"100,100"}
+A few months later, you see on the news that Sahara has experienced a data breach that affected hundreds of thousands of people. Unfortunately, you are one of the victims of the breach. You notice there are login attempts at times you know you were away from your computer, and you have been getting spam calls more frequently. You check your bank account and find purchases you never authorized. What was supposed to be a fun holiday shopping spree, turned into a nightmare you never asked for.
+
+Moral of the story: Once you share sensitive information with businesses, the consequences of your data being leaked is out of your control. 
+
+[[Next->Perspective Flip]] 
+
+
+:: Data Sold {"position":"375,350","size":"100,100"}
+In the weeks following your holiday shopping spree, you notice your advertisements are extremely targeted. You find the exact same ad on all of your social media apps, and you also receive newletters in the mail from businesses you do not recognize. You do not think too highly of it, but as you continue to see the same ads for weeks on end, you start to get more and more annoyed.
+
+It is now you realize that Sahara sold your data to a broker, who then sold your data to other businesses as leads. No wonder you research toasters one time, and get toaster ads the next day.
+
+[[Next->Perspective Flip]]
+
+
+:: Guest {"position":"375,225","size":"100,100"}
+You decide not to create an account because it is not worth it, since you are only shopping for today. At the very bottom of the window, you see a banner about cookies, with the option to either "accept all cookies" or "only allow neccessary cookies".
+
+[[Accept All Cookies->Data Sold]]
+[[Only Allow Neccessary Cookies->Data Sold]]
+
+
+:: No {"position":"550,450","size":"100,100"}
+''Your decision does not affect the game.''
+
+Your decision to continue collecting sensitive data just means you have to be more responsible with said data. Your customers trust that their data is in good hands, so do not break that trust.
+
+
+[[Next -> Boss]]
+
+
+:: Perspective Flip {"position":"1000,50","size":"100,100"}
+Now let's change the perspective:
+
+The CEO of Sahara has been forced to resign for gross negligence, which lead to unethical business practices. The Board of Directors has appointed you as the new CEO of Sahara, and you are tasked to fix the mess that the former CEO left behind.
+
+[[Next -> Boss]]
+
+
+:: Start {"position":"300,75","size":"100,100"}
+Because it is the holiday season, you decide to do some online shopping. Instead of going to Amazon, you find an online retail store that goes by the name Sahara. The website loads into the browser, and the first thing you see is the option to create an account. If you choose to create an account, you get a 15% discount on all purchases.
+
+[[Create an Account->Account]]
+[[Continue as Guest->Guest]]
+
+
+:: Subpoena {"position":"900,725","size":"100,100"}
+Because you chose not to report the data breach from the former CEO, CISA comes after you with a RFI (Request for Information), since you are the new head of the company. Ignoring the request forces CISA to issue a subpoena to get the information from you. You continue to not comply, missing the subpoena, and now CISA transfers you to the DOJ for contempt of court. A judge forces you to pay fines until you comply. The business loses too much money from the fines, so the Board of Directors removes you from the CEO position.
+
+Your job was short lived.
+
+[[Try again? ->Start]] 
+
+
+:: Yes {"position":"675,450","size":"100,100"}
+''Your decision does not affect the game.''
+
+Your decision to not collect sensitive data means Sahara is doing business the old-school way. Either you market blindly, or engage with your customers to know who your target market is. Is this a bad thing? Not really, but it is more time consuming.
+
+[[Next -> Boss]]
